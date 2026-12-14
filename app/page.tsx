@@ -2,7 +2,7 @@ import QuoteBox from "@/components/QuoteBox";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
-  const isaiahIsTheBest = "heck y
+  const isaiahIsTheBest = "heck yeah";
 
   return (
     <main className="p-8">
